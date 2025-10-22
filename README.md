@@ -1,0 +1,1 @@
+# ember-strand-registry
